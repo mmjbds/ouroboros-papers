@@ -1,69 +1,42 @@
-# Ouroboros: Reflexive Intelligence & Multi-Reward GRPO
+# Ouroboros Research Manuscript Archive
 
-[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-Paper%202%20Submitted-blue)]()
-[![ICAIF 2026](https://img.shields.io/badge/ICAIF%202026-Paper%203%20Evaluation-orange)]()
-[![Ouroboros](https://img.shields.io/badge/Model-Ouroboros%20V35%20(Stable)-green)]()
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
-> **"Traditional AI learns how humans describe the world. Reflexive AI learns how its own decisions alter the world."**
+The Ouroboros Project is a research program on AI systems that must reason about their own causal footprint, learn from action and failure, and carry auditable evidence into consequential decisions.
 
-Ouroboros is a comprehensive research program and cognitive architecture (V35) dedicated to **Reflexive Intelligence** — the capacity for AI systems to reason about their own causal impact on non-stationary environments.
+This repository is a source-manuscript archive. It is not the complete SOVEREIGN product, a model release, a production deployment, or a record of private training and customer systems.
 
----
+## Manuscripts
 
-## 📚 Research Program (The Six-Paper Framework)
+| File | Research object |
+|------|-----------------|
+| `paper1_reflexive_intelligence.tex` | Reflexive intelligence in observer-participant environments |
+| `paper2_reflexbench.tex` | Observer-depth evaluation and ReflexBench |
+| `paper2_reflexbench_chinaxiv.tex` | ReflexBench source variant |
+| `paper3_multi_reward_grpo.tex` | Multi-reward learning dynamics |
+| `paper4_ouroboros_v22.tex` | Ouroboros architecture manuscript |
+| `paper5_cognitive_lifecycle.tex` | Cognitive lifecycle and failure memory |
+| `paper6_cognitive_reward_topology.tex` | Cognitive reward topology |
 
-We formalize reflexive intelligence through six interlinked papers. All source code and manuscripts are located in the [`ouroboros-papers/`](ouroboros-papers/) directory.
+Submission and publication states can change independently of source files. Use the canonical public paper index and DOI records rather than badges or filenames:
 
-| ID | Paper Title | Target / Status | Key Contribution |
-|:---|:---|:---|:---|
-| **P1** | *Reflexive Intelligence* | Zenodo (Published) | SCRGN multi-tier reward formalization |
-| **P2** | *Observer Depth (ReflexBench)* | **NeurIPS 2026 (Submitted)** | First benchmark for reflexive reasoning |
-| **P3** | *When Rewards Collide* | **ICAIF 2026 (Backtesting)** | Multi-reward GRPO dynamics & RIP theory |
-| **P4** | *Ouroboros V22 Architecture* | Zenodo (Published) | Recurrent Depth Cognitive Engine (RDCE) |
-| **P5** | *The Cognitive Lifecycle* | Zenodo (Published) | 9-stage AI lifecycle & Memory Half-life |
-| **P6** | *Cognitive Reward Topology* | Zenodo (Published) | 9-tier (SCRGNDWMT) reward architecture |
+- Paper index: https://mianzhang.org/papers/
+- KDD 2026 technical index: https://mianzhang.org/papers/kdd-2026/
+- Zenodo portfolio: https://zenodo.org/records/20027295
 
----
+## Public and Private Boundary
 
-## 🧠 Technology Stack (V35)
+Public manuscript source may describe concepts, definitions, formulas, experiments, and stated limitations. This repository does not release production orchestration, exact operational weights or thresholds, private prompts or datasets, tuning history, customer material, deployment automation, or unpublished research not present in the committed manuscripts.
 
-- **Base Architecture**: Qwen3.5-35B-A3B (Mixture-of-Experts)
-- **Training Paradigm**: 12-Reward Group Relative Policy Optimization (GRPO)
-- **Cognitive Engine**: Two-Pass "Decoupled Decision-First" Reasoning
-- **Infrastructure**: Cloud-Local Hybrid (NVIDIA A800 + Mac 32GB Unified Memory)
-- **Memory System**: 6-Layer Unified Memory with Hawkes-process temporal decay
+The public release boundary is maintained at:
+https://github.com/mmjbds/mianzhang.org/blob/main/OPEN_SOURCE_BOUNDARY.md
 
----
+## Community
 
-## 📊 Current Progress: Paper 3 Rigorous Evaluation
+- Open research community: https://mianzhang.org/community/
+- GitHub Discussions: https://github.com/mmjbds/mianzhang.org/discussions
+- Contribution guide: https://github.com/mmjbds/mianzhang.org/blob/main/.github/CONTRIBUTING.md
 
-We are currently conducting the **"Grand Exam"** — the most rigorous longitudinal backtest (2014-2026) for Paper 3. 
+## License
 
-- [x] **V35 (Qwen3.5) Baseline established**
-- [x] **ReflexBench (P2) scores finalized** (Total: 2.71+ across frontier models)
-- [/] **Long-term Backtest ongoing** (Full 148-scenario stress test)
-- [ ] **ICAIF 2026 Final Submission**
-
----
-
-## 📂 Project Structure
-
-```bash
-Soul_OS_Workspace/
-├── ouroboros-papers/       # Research manuscripts (LaTeX) and internal README
-├── grpo_rewards/           # Reward logs and training metrics
-├── engine_modules/         # Core logic: RDCE, SOP Evolver, Backtest Engine
-├── Knowledge_Base/         # Cognitive Infrastructure & Causal Chains
-├── cloud_training/         # Hybrid training orchestration scripts
-└── figures/                # Generated research visualizations
-```
-
----
-
-## ⚖️ License & Ethics
-
-This research is conducted under the principle of **Commercial Integrity**. While research findings are public (CC BY 4.0), the core commercial execution engines (`engine_modules/`) are protected IP.
-
-**Author**: Mian Zhang (Independent Researcher)  
-**Contact**: 373743743@qq.com  
-**ORCID**: 0009-0001-9556-3839
+Author-created manuscript source is licensed under CC BY 4.0. Third-party style files, names, marks, figures, and other material retain their own terms. See [CONTENT_AND_MEDIA_LICENSE.md](CONTENT_AND_MEDIA_LICENSE.md).
