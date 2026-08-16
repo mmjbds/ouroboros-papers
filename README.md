@@ -1,5 +1,6 @@
 # Ouroboros Research Manuscript Archive
 
+[![public-ci](https://github.com/mmjbds/ouroboros-papers/actions/workflows/public-ci.yml/badge.svg)](https://github.com/mmjbds/ouroboros-papers/actions/workflows/public-ci.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
 The Ouroboros Project is a research program on AI systems that must reason about their own causal footprint, learn from action and failure, and carry auditable evidence into consequential decisions.
@@ -17,6 +18,8 @@ This repository is a source-manuscript archive. It is not the complete SOVEREIGN
 | `paper4_ouroboros_v22.tex` | Ouroboros architecture manuscript |
 | `paper5_cognitive_lifecycle.tex` | Cognitive lifecycle and failure memory |
 | `paper6_cognitive_reward_topology.tex` | Cognitive reward topology |
+
+The two ReflexBench figure dependencies are included under `figures/`. The public CI compiles every listed manuscript and verifies [`CHECKSUMS.sha256`](CHECKSUMS.sha256). A passing build establishes source completeness for that commit; it does not validate the papers' scientific claims.
 
 Submission and publication states can change independently of source files. Use the canonical public paper index and DOI records rather than badges or filenames:
 
@@ -36,6 +39,8 @@ https://github.com/mmjbds/mianzhang.org/blob/main/OPEN_SOURCE_BOUNDARY.md
 - Open research community: https://mianzhang.org/community/
 - GitHub Discussions: https://github.com/mmjbds/mianzhang.org/discussions
 - Contribution guide: https://github.com/mmjbds/mianzhang.org/blob/main/.github/CONTRIBUTING.md
+- Repository contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Private security route: [SECURITY.md](SECURITY.md)
 
 ## License
 

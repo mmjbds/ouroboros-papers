@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific paper and DOI record rather than the archive as a single work."
+title: "Ouroboros Research Manuscript Archive"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Mian
+license: CC-BY-4.0
+repository-code: "https://github.com/mmjbds/ouroboros-papers"
+url: "https://mianzhang.org/papers/"

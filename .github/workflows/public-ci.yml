@@ -1,0 +1,33 @@
+name: public-ci
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify frozen source checksums
+        run: sha256sum --check CHECKSUMS.sha256
+
+  compile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        root_file:
+          - paper1_reflexive_intelligence.tex
+          - paper2_reflexbench.tex
+          - paper2_reflexbench_chinaxiv.tex
+          - paper3_multi_reward_grpo.tex
+          - paper4_ouroboros_v22.tex
+          - paper5_cognitive_lifecycle.tex
+          - paper6_cognitive_reward_topology.tex
+    steps:
+      - uses: actions/checkout@v6
+      - uses: xu-cheng/latex-action@v4
+        with:
+          root_file: ${{ matrix.root_file }}

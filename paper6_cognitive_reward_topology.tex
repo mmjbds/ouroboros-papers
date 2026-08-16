@@ -3,12 +3,13 @@
 \usepackage[final]{neurips_2026}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[hidelinks]{hyperref}
+\hypersetup{hidelinks}
 \usepackage{url}
 \usepackage{booktabs}
 \usepackage{amsfonts}
 \usepackage{amsmath}
 \usepackage{amssymb}
+\usepackage{amsthm}
 \usepackage{nicefrac}
 \usepackage{microtype}
 \usepackage{xcolor}
@@ -17,6 +18,9 @@
 \usepackage{graphicx}
 \usepackage{CJKutf8}
 \usepackage{pifont}  % for \ding circled numbers
+
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
 
 \title{From Keyword Detection to Cognitive Measurement:\\
 A Nine-Tier Reward Topology for Reflexive AI}
@@ -344,7 +348,7 @@ Our resonance bonus models \emph{xiangsheng}. We now add \emph{xiangke}---antago
 
 \subsection{Innovation 10: Multi-Scale Harmony (Four Pillars)}
 
-The Chinese Four Pillars system (BaZi, $\sim$200 BCE) encodes time at four scales (Year, Month, Day, Hour) and analyzes \emph{cross-scale interactions}: $\he$ (harmony, same direction) and $\chong$ (clash, opposite direction).
+The Chinese Four Pillars system (BaZi, $\sim$200 BCE) encodes time at four scales (Year, Month, Day, Hour) and analyzes \emph{cross-scale interactions}: \emph{He} (harmony, same direction) and \emph{Chong} (clash, opposite direction).
 
 We decompose training reward trajectories into four temporal scales:
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open research discussion
+    url: https://github.com/mmjbds/mianzhang.org/discussions
+    about: Discuss public research extensions, use cases, and cross-paper questions.
+  - name: Canonical paper index
+    url: https://mianzhang.org/papers/
+    about: Check DOI routes and publication boundaries before reporting metadata.
